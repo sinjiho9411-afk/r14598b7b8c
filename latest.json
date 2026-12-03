@@ -1,8 +1,8 @@
 {
-  "version": "0.2.1",
-  "url": "https://raw.githubusercontent.com/sinjiho9411-afk/r14598b7b8c/main/0.2.1.zip",
-  "sha256": "bfbd159cba5359ec77e35606ac512144d4a5bfeb60a96631e9ca9ae3e5572093",
-  "notes": "참고 이미지 첨부, 태그로 나누기, 실제 재질과 글자, 눌러서 열리는 문·창·서랍, 선택 빼기, ChatGPT 지원",
+  "version": "0.2.3",
+  "url": "https://raw.githubusercontent.com/sinjiho9411-afk/r14598b7b8c/main/0.2.3.zip",
+  "sha256": "dc968ce316c1b72d8071ab11b7e53e37f9c9ddb841179eee6385cb33e374596d",
+  "notes": "업데이트 동작 확인용 버전입니다. 기능은 0.2.2와 같습니다.",
   "min_host": 18,
   "released": "2026-12-03"
 }
