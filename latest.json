@@ -1,8 +1,8 @@
 {
-  "version": "0.2.3",
-  "url": "https://raw.githubusercontent.com/sinjiho9411-afk/r14598b7b8c/main/0.2.3.zip",
-  "sha256": "dc968ce316c1b72d8071ab11b7e53e37f9c9ddb841179eee6385cb33e374596d",
-  "notes": "업데이트 동작 확인용 버전입니다. 기능은 0.2.2와 같습니다.",
+  "version": "0.2.5",
+  "url": "https://raw.githubusercontent.com/sinjiho9411-afk/r14598b7b8c/main/0.2.5.zip",
+  "sha256": "98bab9827fd2907b01a1428ed45aaf1127580ce29c89a4c7ea4526b87ad7e419",
+  "notes": "만든 것을 스스로 재서 확인하는 자동 검수, 물건을 가까이 잡아 찍는 확인과 선화 보기, 진행 단계 표시와 단계별 되돌리기, 지금 화면 붙이기, 나무·풀, 품질 선택(빠르게/보통/정성껏)이 추가됐어요.",
   "min_host": 18,
   "released": "2026-12-03"
 }
