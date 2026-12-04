@@ -1,8 +1,8 @@
 {
-  "version": "0.2.9",
-  "url": "https://github.com/sinjiho9411-afk/r14598b7b8c/releases/download/v0.2.9/0.2.9.zip",
-  "sha256": "035640a105ad3a73a51d32fff6634ec3482f531a925864ddd0a0f64d043e6e97",
-  "notes": "직접 저장하거나 다른 이름으로 저장해도 저장된 시각과 파일 이름이 바로 바뀜, 창 제목에는 이름만 표시",
+  "version": "0.3.0",
+  "url": "https://github.com/sinjiho9411-afk/r14598b7b8c/releases/download/v0.3.0/0.3.0.zip",
+  "sha256": "f73a4cbe4368d69bda0e9b3ba7e92d07c68cffdda85d3356332ba98bdbd8208c",
+  "notes": "윈도우에서 AI가 작업하는 동안 저장하면 CFileException 0 오류가 나던 것을 고침",
   "min_host": 18,
   "released": "2026-12-04"
 }
