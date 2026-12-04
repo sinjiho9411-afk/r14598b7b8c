@@ -1,8 +1,8 @@
 {
-  "version": "0.2.8",
-  "url": "https://github.com/sinjiho9411-afk/r14598b7b8c/releases/download/v0.2.8/0.2.8.zip",
-  "sha256": "da4094d18c9ae3cf5c3120eeaf8b4c51801483805d70e04c20f0aab063ecd30b",
-  "notes": "5분마다 자동 저장, 긴 작업이 끝나면 소리로 알림, 갑자기 꺼진 뒤 이어서 하기, 작업은 시작한 파일에만 하고 파일 이름을 창에 표시, 추천 작업을 Tab 으로 입력",
+  "version": "0.2.9",
+  "url": "https://github.com/sinjiho9411-afk/r14598b7b8c/releases/download/v0.2.9/0.2.9.zip",
+  "sha256": "035640a105ad3a73a51d32fff6634ec3482f531a925864ddd0a0f64d043e6e97",
+  "notes": "직접 저장하거나 다른 이름으로 저장해도 저장된 시각과 파일 이름이 바로 바뀜, 창 제목에는 이름만 표시",
   "min_host": 18,
   "released": "2026-12-04"
 }
