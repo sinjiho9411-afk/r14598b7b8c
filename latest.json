@@ -1,8 +1,8 @@
 {
-  "version": "0.3.0",
-  "url": "https://github.com/sinjiho9411-afk/r14598b7b8c/releases/download/v0.3.0/0.3.0.zip",
-  "sha256": "f73a4cbe4368d69bda0e9b3ba7e92d07c68cffdda85d3356332ba98bdbd8208c",
-  "notes": "윈도우에서 AI가 작업하는 동안 저장하면 CFileException 0 오류가 나던 것을 고침",
+  "version": "0.3.2",
+  "url": "https://github.com/sinjiho9411-afk/r14598b7b8c/releases/download/v0.3.2/0.3.2.zip",
+  "sha256": "74eff07aac031fb3512b84394deb597447f876c938d3b62aea8bfba02a5798e0",
+  "notes": "다시 연 대화를 AI가 이어서 기억함, AI가 작업한 파일만 자동 저장, 대화 정리 중 표시, 작업 중 다른 파일을 열 때의 문제 수정",
   "min_host": 18,
   "released": "2026-12-04"
 }
