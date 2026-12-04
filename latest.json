@@ -1,8 +1,8 @@
 {
-  "version": "0.2.5",
-  "url": "https://github.com/sinjiho9411-afk/r14598b7b8c/releases/download/v0.2.5/0.2.5.zip",
-  "sha256": "98bab9827fd2907b01a1428ed45aaf1127580ce29c89a4c7ea4526b87ad7e419",
-  "notes": "만든 것을 스스로 재서 확인하는 자동 검수, 물건을 가까이 잡아 찍는 확인과 선화 보기, 진행 단계 표시와 단계별 되돌리기, 지금 화면 붙이기, 나무·풀, 품질 선택(빠르게/보통/정성껏)이 추가됐어요.",
+  "version": "0.2.7",
+  "url": "https://github.com/sinjiho9411-afk/r14598b7b8c/releases/download/v0.2.7/0.2.7.zip",
+  "sha256": "02ac8159d3477a3e5d285fd1c6662ad43c63a078ab9f35a4c176ab418a31eb9e",
+  "notes": "커튼과 블라인드도 클릭으로 걷고 올릴 수 있어요. 문과 장 문, 미닫이가 실제처럼 열리는 방향으로 만들어지고, 화면과 간판은 그림으로, 나무와 덤불은 가지와 잎으로 만들어져요.",
   "min_host": 18,
-  "released": "2026-12-03"
+  "released": "2026-12-04"
 }
