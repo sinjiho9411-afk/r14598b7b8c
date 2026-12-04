@@ -1,8 +1,8 @@
 {
-  "version": "0.3.4",
-  "url": "https://github.com/sinjiho9411-afk/r14598b7b8c/releases/download/v0.3.4/0.3.4.zip",
-  "sha256": "403e60ad609123681dba8961a52daa49177cc4966b22b2e2fe3a65860fcedc96",
-  "notes": "방 마감·커튼·화분의 색을 장소에 맞게 AI가 고름, 분위기 질문에 \"무난하게\" 선택지, 찾아 달라고 할 때만 웹 참고, 참고 이미지를 한 대화에 제한 없이 붙임(한 번에 12장), 저장한 파일 이름이 바로 따라옴",
+  "version": "0.3.5",
+  "url": "https://github.com/sinjiho9411-afk/r14598b7b8c/releases/download/v0.3.5/0.3.5.zip",
+  "sha256": "17eed4be19ebc5e58c8edea7bdd67bc6ac6b0d12175c4bf3642a7d013df8cd34",
+  "notes": "가구 위 소품이 뜨거나 묻힌 것과 부품이 묻히거나 겹친 것을 자동으로 찾아냄, 완료 보고 전에 AI가 소품까지 둘러보고 고침, 자동차를 실제 차종처럼 만들고 한국 배경이면 운전대를 왼쪽에",
   "min_host": 18,
   "released": "2026-12-04"
 }
