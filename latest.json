@@ -1,8 +1,8 @@
 {
-  "version": "0.3.5",
-  "url": "https://github.com/sinjiho9411-afk/r14598b7b8c/releases/download/v0.3.5/0.3.5.zip",
-  "sha256": "17eed4be19ebc5e58c8edea7bdd67bc6ac6b0d12175c4bf3642a7d013df8cd34",
-  "notes": "가구 위 소품이 뜨거나 묻힌 것과 부품이 묻히거나 겹친 것을 자동으로 찾아냄, 완료 보고 전에 AI가 소품까지 둘러보고 고침, 자동차를 실제 차종처럼 만들고 한국 배경이면 운전대를 왼쪽에",
+  "version": "0.3.6",
+  "url": "https://github.com/sinjiho9411-afk/r14598b7b8c/releases/download/v0.3.6/0.3.6.zip",
+  "sha256": "9e181ea7d5699911b8858e938167e621db60f1250c5a92964baf87ab61419d35",
+  "notes": "장소만 입력하면 필요한 장면을 묻고, 나머지 설계는 맡길 수 있어요. 복사한 가구도 원하는 부품 하나만 고칠 수 있고, 작업을 확인한 뒤에는 원래 보던 시점으로 돌아와요.",
   "min_host": 18,
-  "released": "2026-12-04"
+  "released": "2026-12-05"
 }
