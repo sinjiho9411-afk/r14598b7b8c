@@ -1,8 +1,8 @@
 {
-  "version": "0.3.6",
-  "url": "https://github.com/sinjiho9411-afk/r14598b7b8c/releases/download/v0.3.6/0.3.6.zip",
-  "sha256": "9e181ea7d5699911b8858e938167e621db60f1250c5a92964baf87ab61419d35",
-  "notes": "장소만 입력하면 필요한 장면을 묻고, 나머지 설계는 맡길 수 있어요. 복사한 가구도 원하는 부품 하나만 고칠 수 있고, 작업을 확인한 뒤에는 원래 보던 시점으로 돌아와요.",
+  "version": "0.3.7",
+  "url": "https://github.com/sinjiho9411-afk/r14598b7b8c/releases/download/v0.3.7/0.3.7.zip",
+  "sha256": "e69dc9c945962ae83710e9a94de01b38c6e9612377eeca5aeb30e502634c144f",
+  "notes": "그룹을 열어 둔 채 AI에게 시키면 꺼지던 문제를 고침, AI가 작업하는 동안에도 5분마다 자동 저장, AI가 화면을 묶어서 확인해 작업이 빨라짐, 채팅창을 닫았다 열어도 질문과 실패 안내가 남음, 오류 안내를 쉬운 말로 바꿈",
   "min_host": 18,
-  "released": "2026-12-05"
+  "released": "2026-12-10"
 }
